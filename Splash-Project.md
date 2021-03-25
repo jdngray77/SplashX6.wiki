@@ -4,7 +4,7 @@ These projects were simply a pathway to learning, by trial and error.
 
 Splash X6 is the latest instalment inspired by [Sid Meiers's Civilisation], and [FreeCiv], to be a turn-based RPG civilisation strategy game.
 
-Work on X6 began on 19/3/2021, thanks to [Dylan Brand]'s spark to learn development, and to create a game.
+Work on X6 began on 19/3/2021, thanks to [Dylan Brand](https://github.com/Dylan773)'s spark to learn development, and to create a game.
 
 ## Historic Versions
 
