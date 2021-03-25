@@ -26,7 +26,7 @@ The tiles dictionary contains resource identifier strings for each tile within t
 #### Key
 Tile key's are equal to their `x,y` (row, column) position in the tile sheet, and specifies a resource identification string that can be used to reference that tile in-game.
 
-When loading a tile, X6 looks up the tile's x,y position in this dictionary to find it's resource name. This dynamic lookup permits keys to be in any order.
+When loading a tile at tile set import, X6 looks up the tile's x,y position in this dictionary to find it's resource name. This dynamic lookup permits keys to be in any order.
 
 #### Value
 Values in the `tiles` dictionary are known as the `resource identifier` of the *tile*. There are a few different formats for this identifier, depending on the type of tile in the sheet.
