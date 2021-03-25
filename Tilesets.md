@@ -43,7 +43,12 @@ let b = resource identifier for a grass tileset.
 
 Tile 0,0 on tileset a is pure water, that is to say it has water on all four quadrants of the tile. It's resource identifier would be `a_a_a_a`.
 
+![aaaa](https://user-images.githubusercontent.com/50697488/112461974-6ec56200-8d58-11eb-8868-459fc77bfcaf.png)
+
 Tile 0,1 on tileset a is similar to 0,0, but the north quadrant is grass. It's resource identifier would be `b_a_a_a`.
+
+![baaa](https://user-images.githubusercontent.com/50697488/112461972-6e2ccb80-8d58-11eb-9126-20965d8b7e3b.png)
+
 
 #### Referencing a tile
 To reference a tile within the game, a fully qualified tile identifier is required. A fully qualified identified contains the identifier of the   before the identifier of a tile, separated by a period.
@@ -65,9 +70,18 @@ Given tiles for population of 8, 16, 32 and 64, a city of size 15 will use the s
 The binary last segment identifies city tiles with and without a defensive wall built. Every city should have a walled tile, but X6 will default the no-wall tile if it isn't available.
 
 i.e
+
 `chicago_16_wall` = chicago, from the population of 16, has defensive wall
 
+![wall](https://user-images.githubusercontent.com/50697488/112461558-f199ed00-8d57-11eb-8886-c53f921c4a48.png)
+
+
+`chicago_16` = chicago, from the population of 16
+
+![no wall](https://user-images.githubusercontent.com/50697488/112461556-f1015680-8d57-11eb-9346-c522b597bd15.png)
 
 `chicago_8` = chicago, from the population of 8
+
+![8](https://user-images.githubusercontent.com/50697488/112461713-2148f500-8d58-11eb-8585-e9da261cf3f7.png)
 
 
