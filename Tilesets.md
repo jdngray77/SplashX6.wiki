@@ -1,6 +1,6 @@
 `com.shinkson47.splashx6.tiles`
 
-Splash X6 uses tilesets from [FreeCiv][www.freeciv.org]. 
+Splash X6 uses tilesets from [FreeCiv](www.freeciv.org). They can be found [in the project](https://github.com/Pheonix-org/SplashX6/tree/dev/rendering/rsc/tilesets)
 
 Tile sets are composed of two files:
 * `*.tileset` - The tile set's data. This is the file which is loaded.
@@ -83,5 +83,4 @@ i.e
 `chicago_8` = chicago, from the population of 8
 
 ![8](https://user-images.githubusercontent.com/50697488/112461713-2148f500-8d58-11eb-8585-e9da261cf3f7.png)
-
 
