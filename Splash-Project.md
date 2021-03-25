@@ -1,4 +1,4 @@
-The splash project, originally started in 2017, is an experimental development playground. Until Splash X6, no instalments had any goal. There was no picture for what the game was, how it would play, or how it should be made. 
+The splash project, originally started in 2017, is an experimental development playground. Until Splash X6, it was solely developed by [Jordan](https://www.github/Shinkson47), and instalments had no true end goal or direction. There was no picture for what the game was, how it would play, or how it should be made. 
 
 These projects were simply a pathway to learning, by trial and error.
 
