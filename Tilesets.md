@@ -51,7 +51,7 @@ Tile 0,1 on tileset a is similar to 0,0, but the north quadrant is grass. It's r
 
 
 #### Referencing a tile
-To reference a tile within the game, a fully qualified tile identifier is required. A fully qualified identifier contains the identifier of the   before the identifier of a tile, separated by a period.
+To reference a tile within the game, a fully qualified tile identifier is required. A fully qualified identifier contains the identifier of the sheet before the identifier of a tile, separated by a period.
 
 For example, the map would store the example above as `a.b_a_a_a`.
 
