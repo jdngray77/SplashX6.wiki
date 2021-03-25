@@ -61,7 +61,7 @@ This fully qualified naming scheme applies for all tile name formats.
 
 Cities are similar, however they contain different data. 
 
-The first section stores the name of the city. 
+The first section stores the name of the civilisation that the city belongs to. 
 
 Second is the city size (Representing population / size of growth - not tile size. i.e population size 8) from which this tile will be used. When a city grows, it will pick the tile equal to or below the cities size. For example;
 
@@ -71,16 +71,15 @@ The binary last segment identifies city tiles with and without a defensive wall 
 
 i.e
 
-`chicago_16_wall` = chicago, from the population of 16, has defensive wall
+`america_16_wall` = america, from the population of 16, has defensive wall
 
 ![wall](https://user-images.githubusercontent.com/50697488/112461558-f199ed00-8d57-11eb-8886-c53f921c4a48.png)
 
 
-`chicago_16` = chicago, from the population of 16
+`america_16` = america, from the population of 16
 
 ![no wall](https://user-images.githubusercontent.com/50697488/112461556-f1015680-8d57-11eb-9346-c522b597bd15.png)
 
-`chicago_8` = chicago, from the population of 8
+`america_8` = america, from the population of 8
 
 ![8](https://user-images.githubusercontent.com/50697488/112461713-2148f500-8d58-11eb-8585-e9da261cf3f7.png)
-
