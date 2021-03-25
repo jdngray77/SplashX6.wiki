@@ -4,7 +4,7 @@ Special thanks to those who have contributed to the project, including the creat
 
 | Contributor                                   | Contribution                                |
 |-----------------------------------------------|---------------------------------------------|
-| Dylan Brand                                   | X6's Inspiration, Game designer, Programmer |
+| [Dylan Brand](https://github.com/Dylan773/)   | X6's Inspiration, Game designer, Programmer |
 | [Jordan Gray](https://github.com/shinkson47/) | Lead programmer, Repo manager               |
 
 ## Assets
