@@ -6,7 +6,7 @@
 
 * World
 
-* [World Generation](https://github.com/Pheonix-org/SplashX6/wiki/World-Generation
+* [World Generation](https://github.com/Pheonix-org/SplashX6/wiki/World-Generation)
 
 [The Splash Project](https://github.com/Pheonix-org/SplashX6/wiki/Splash-Project)
 
