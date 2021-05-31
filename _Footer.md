@@ -1,0 +1,1 @@
+https://shinkson47.in/SplashX6
