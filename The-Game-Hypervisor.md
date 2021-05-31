@@ -11,3 +11,7 @@ Some of the things it's in charge of include :
  - Hooking events on turns
  - Sending instructions to the camera
  - Misc game utilities.
+
+TODO
+API validation,
+naming convention
