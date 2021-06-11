@@ -8,6 +8,9 @@
 - Resources
 - Actions
 
+## Cities
+- Population
+
 ## World
 - Tiles
 - [Tilesets](https://github.com/Pheonix-org/SplashX6/wiki/Tilesets)
