@@ -3,6 +3,7 @@
 ## Systems
 - [Hypervisor](https://github.com/Pheonix-org/SplashX6/wiki/The-Game-Hypervisor)
 - Audio manager
+- [Spotify](https://github.com/Pheonix-org/SplashX6/wiki/Spotify)
 
 ## Units
 - Resources
