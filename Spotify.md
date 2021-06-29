@@ -1,8 +1,8 @@
 ## Spotify Integration for Splash X6.
 
-If you get bored of the internal soundtrack, splash let's you play your own music instead, and control it from within the game!
+If you get bored of the internal soundtrack, Splash let's you play your own music instead, and control it from within the game!
 
-*Note that the game cannot stream from Spotify, but can control a client you have open elsewhere.*
+*Note that the game cannot stream from Spotify, but it can control a Spotify client you have open elsewhere.*
 
 # Connecting Splash X6 to your Spotify account.
 
